@@ -1,8 +1,112 @@
 ﻿@{
-    ViewData["Title"] = "Home Page";
+    ViewData["Title"] = "Home";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
-</div>
+<section class="hero">
+    <div class="hero-content">
+        <p class="eyebrow">WELCOME TO B3ANS</p>
+
+        <h1>
+            LIFE'S TOO SHORT<br />
+            TO BE <span>ORDINARY.</span>
+        </h1>
+
+        <p class="hero-description">
+            Clothing, art, and other questionable decisions.
+            Find something weird. Make it yours.
+        </p>
+
+        <a asp-controller="Shop"
+           asp-action="Index"
+           class="button button-dark">
+            Explore the collection
+        </a>
+    </div>
+
+    <div class="hero-art">
+        <div class="bean-mascot">
+            <div class="bean-eye bean-eye-left"></div>
+            <div class="bean-eye bean-eye-right"></div>
+            <div class="bean-mouth"></div>
+        </div>
+
+        <span class="hero-art-caption">JUST A LITTLE DIFFERENT.</span>
+    </div>
+
+    <div class="hero-scroll">
+        <span>SCROLL TO EXPLORE</span>
+        <span>↓</span>
+    </div>
+</section>
+
+
+<section class="featured-section">
+    <div class="section-heading">
+        <div>
+            <p class="eyebrow">THE GOOD STUFF</p>
+            <h2>FEATURED FINDS.</h2>
+        </div>
+
+        <a asp-controller="Shop"
+           asp-action="Index"
+           class="text-link">
+            View everything →
+        </a>
+    </div>
+
+    <div class="featured-grid">
+        <div class="product-placeholder">
+            <span>COMING SOON</span>
+            <div class="placeholder-bean">b3</div>
+            <h3>THE FIRST DROP</h3>
+        </div>
+
+        <div class="product-placeholder">
+            <span>COMING SOON</span>
+            <div class="placeholder-bean">3</div>
+            <h3>QUESTIONABLE GOODS</h3>
+        </div>
+    </div>
+</section>
+
+
+<section class="brand-section">
+    <div class="brand-art">
+        <span class="brand-art-text">BEAN<br />THERE.</span>
+    </div>
+
+    <div class="brand-content">
+        <p class="eyebrow">WHAT IS B3ANS?</p>
+
+        <h2>IT'S A BEAN.<br />IT'S A LIFESTYLE.<br /><span>IT'S COMPLICATED.</span></h2>
+
+        <p>
+            B3ans is built around a simple idea:
+            a little character can find itself in a lot of
+            unexpected situations.
+        </p>
+
+        <p>
+            From clothing to artwork and everything in between,
+            we're here to make things a little less ordinary.
+        </p>
+
+        <a asp-controller="About"
+           asp-action="Index"
+           class="button button-outline">
+            Get to know us
+        </a>
+    </div>
+</section>
+
+
+<section class="closing-section">
+    <p class="eyebrow">YOUR NEW FAVORITE THING AWAITS</p>
+    <h2>GO ON. BE WEIRD.</h2>
+
+    <a asp-controller="Shop"
+       asp-action="Index"
+       class="button button-light">
+        Shop B3ans
+    </a>
+</section>

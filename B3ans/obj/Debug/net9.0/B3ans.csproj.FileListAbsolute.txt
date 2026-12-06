@@ -22,7 +22,6 @@ C:\Users\wrath\source\repos\B3ans\B3ans\obj\Debug\net9.0\rjsmcshtml.dswa.cache.j
 C:\Users\wrath\source\repos\B3ans\B3ans\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
 C:\Users\wrath\source\repos\B3ans\B3ans\obj\Debug\net9.0\scopedcss\bundle\B3ans.styles.css
 C:\Users\wrath\source\repos\B3ans\B3ans\obj\Debug\net9.0\scopedcss\projectbundle\B3ans.bundle.scp.css
-C:\Users\wrath\source\repos\B3ans\B3ans\obj\Debug\net9.0\compressed\ojmmeurr83-b9sayid5wm.gz
 C:\Users\wrath\source\repos\B3ans\B3ans\obj\Debug\net9.0\compressed\l5etrh0nnj-61n19gt1b8.gz
 C:\Users\wrath\source\repos\B3ans\B3ans\obj\Debug\net9.0\compressed\yuah95t4mo-xtxxf3hu2r.gz
 C:\Users\wrath\source\repos\B3ans\B3ans\obj\Debug\net9.0\compressed\49g0qep86s-bqjiyaj88i.gz
@@ -100,3 +99,4 @@ C:\Users\wrath\source\repos\B3ans\B3ans\obj\Debug\net9.0\compressed\d2azcl0f6m-d
 C:\Users\wrath\source\repos\B3ans\B3ans\obj\Debug\net9.0\compressed\ragxxztpc8-dyjx89twm7.gz
 C:\Users\wrath\source\repos\B3ans\B3ans\obj\Debug\net9.0\compressed\cmh6s9eif3-dyjx89twm7.gz
 C:\Users\wrath\source\repos\B3ans\B3ans\obj\Debug\net9.0\compressed\3a787c4us9-3r8b2a0bt1.gz
+C:\Users\wrath\source\repos\B3ans\B3ans\obj\Debug\net9.0\compressed\ojmmeurr83-p690ongrt6.gz
